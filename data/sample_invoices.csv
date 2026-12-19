@@ -1,0 +1,7 @@
+invoice_number,client_name,client_email,issue_date,due_date,description,quantity,unit_price,tax_rate_percent,discount_percent,status
+INV-2026-001,Acme Retail Demo,billing@acme-demo.example,2026-11-01,2026-11-30,Website redesign,1,45000,18,10,paid
+INV-2026-002,BluePeak Studios Demo,accounts@bluepeak-demo.example,2026-11-15,2026-12-15,Landing page development,2,12000,18,0,unpaid
+INV-2026-003,Northwind Traders Demo,finance@northwind-demo.example,2026-12-01,2027-01-15,Monthly maintenance,1,8000,18,5,unpaid
+INV-2026-004,Cedar Labs Demo,payables@cedar-demo.example,2026-10-20,2026-11-19,UI audit hours,10,1500,18,0,unpaid
+INV-2026-005,Harbor Foods Demo,billing@harbor-demo.example,2026-12-05,2027-01-04,E-commerce setup,1,60000,18,15,paid
+INV-2026-006,PixelWorks Demo,ops@pixelworks-demo.example,2026-12-10,2027-01-09,Logo and brand kit,1,15000,18,0,unpaid

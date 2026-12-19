@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invoice Report</title><style>*{box-sizing:border-box}body{font-family:system-ui,Arial,sans-serif;margin:0;background:#f4f6fb;color:#17233b}
+main{max-width:980px;margin:auto;padding:24px}h1{margin:0 0 4px}.sub{color:#5a6a85}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:20px 0}
+.card{background:#fff;border:1px solid #dde4f0;border-radius:12px;padding:16px}.card b{font-size:1.5rem;display:block}
+.wrap{overflow-x:auto;background:#fff;border:1px solid #dde4f0;border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:720px}th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #edf0f6}
+th{background:#eef2fb}.paid{color:#137333}.overdue{color:#b3261e;font-weight:600}.unpaid{color:#8a6100}
+footer{color:#5a6a85;font-size:.9rem;margin-top:16px}</style></head><body><main>
+<h1>Invoice Report</h1><p class="sub">Generated 2026-12-19 · Amounts in INR · Demo/sample data unless replaced with your own file.</p>
+<section class="cards">
+<div class="card">Invoices<b>6</b></div>
+<div class="card">Total billed<b>180658.00</b></div>
+<div class="card">Paid<b>107970.00</b></div>
+<div class="card">Outstanding<b>72688.00</b></div>
+<div class="card">Overdue (2)<b>46020.00</b></div>
+</section><div class="wrap"><table><thead><tr><th>Invoice</th><th>Client</th><th>Due</th>
+<th>Subtotal</th><th>Tax</th><th>Total</th><th>Status</th></tr></thead>
+<tbody><tr><td>INV-2026-001</td><td>Acme Retail Demo</td><td>2026-11-30</td><td>45000.00</td><td>7290.00</td><td><strong>47790.00</strong></td><td class='paid'>paid</td></tr><tr><td>INV-2026-002</td><td>BluePeak Studios Demo</td><td>2026-12-15</td><td>24000.00</td><td>4320.00</td><td><strong>28320.00</strong></td><td class='overdue'>overdue</td></tr><tr><td>INV-2026-003</td><td>Northwind Traders Demo</td><td>2027-01-15</td><td>8000.00</td><td>1368.00</td><td><strong>8968.00</strong></td><td class='unpaid'>unpaid</td></tr><tr><td>INV-2026-004</td><td>Cedar Labs Demo</td><td>2026-11-19</td><td>15000.00</td><td>2700.00</td><td><strong>17700.00</strong></td><td class='overdue'>overdue</td></tr><tr><td>INV-2026-005</td><td>Harbor Foods Demo</td><td>2027-01-04</td><td>60000.00</td><td>9180.00</td><td><strong>60180.00</strong></td><td class='paid'>paid</td></tr><tr><td>INV-2026-006</td><td>PixelWorks Demo</td><td>2027-01-09</td><td>15000.00</td><td>2700.00</td><td><strong>17700.00</strong></td><td class='unpaid'>unpaid</td></tr></tbody></table></div>
+<footer>Tax is applied after discount. Generated locally by Invoice Automation Toolkit.</footer>
+</main></body></html>
